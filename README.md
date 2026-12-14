@@ -2,7 +2,7 @@
 
 I’m Deng Hang， I‘m honored to do AI-Alignment research in the PAIR-LAB
 
-我的新书《大语言模型：训练、精调与对齐》发布啦！
+我的新书《大语言模型：训练、精调与对齐》（金鱼书）发布啦！
 
 - [关于本书](https://mp.weixin.qq.com/s/qtnYIY-3U6up_o3DmCb4iw)
 - [主页: pkullm.com](https://pkullm.com)
